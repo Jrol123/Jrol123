@@ -1,10 +1,15 @@
 # Welcome, fellow coder!
 
-### Right now i'm a 1-th year master's student at the FEFU. Studying at the "Корпоративные Информационные системы".
+## Artemii Popovkin — Python Backend Developer
 
-Feel free to invite me to projects!
+Python developer focused on backend systems, business process automation and data processing.
 
-<!---
-Jrol123/Jrol123 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Currently working with accounting systems and studying for a Master's degree at FEFU under speciality "Корпоративные Информационные системы".
+
+- Backend · Python, Django, Flask
+- Databases · PostgreSQL, MySQL
+- Infrastructure · Docker, Linux, Git
+- Automation · Selenium, REST APIs, document generation
+- Languages · Russian, English C1
+
+Open to remote work and freelance projects.

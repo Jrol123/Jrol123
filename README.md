@@ -1,6 +1,6 @@
 # Welcome, fellow coder!
 
-### Right now i'm a 4-th year student at the FEFU. Studying at the "Сквозные цифровые технологии".
+### Right now i'm a 1-th year master's student at the FEFU. Studying at the "Корпоративные Информационные системы".
 
 Feel free to invite me to projects!
 
